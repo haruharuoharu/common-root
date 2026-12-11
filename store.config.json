@@ -1,0 +1,52 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "copyright": "2026 haruharuoharu",
+    "categories": [
+      "LIFESTYLE",
+      "UTILITIES"
+    ],
+    "info": {
+      "ja": {
+        "title": "Common Root（コモンルート）",
+        "subtitle": "投稿前のひと呼吸で、共通点さがし",
+        "description": "SNSで意見の違う投稿を見てカッとなったとき、投稿する前にひと呼吸。相手と自分の「根っこ」にある共通点を探すアプリです。根っこは、きっと同じ。\n\n【共通点】\n・モヤッとした意見を書くか、よくある例から選びます\n・例を選ぶと、相手が大事にしていそうな価値観を予想して選んでおきます\n・「安全」「自由」「公平」「家族」「思いやり」など12枚の価値観カードから、あなたと相手が大事にしているものを選びます\n・2つの円の重なりに、共通点が浮かび上がります\n\n【トゲ度】\n・投稿したい文を書くと、アプリに用意した言葉リストをもとにトゲ度（0〜100）を表示します\n・強い言葉は色付きで表示されます\n・サボテンのキャラクター「トゲまる」が反応し、トゲが減ると花が咲きます\n\n【一言】\n・見つけた共通点から始める言い換え例を4つ表示します\n・コピーボタンや長押しでコピーでき、そのままトゲ度も測れます\n\n日本語と英語の切り替えに対応しています。\nSNSでつい強い言葉を使いそうになる人、意見の違う相手ともうまく話したい人におすすめです。",
+        "keywords": [
+          "SNS疲れ",
+          "言い換え",
+          "炎上対策",
+          "共通点",
+          "価値観",
+          "深呼吸",
+          "投稿前チェック"
+        ],
+        "promoText": "カッとなったら、投稿前にひと呼吸。価値観カードで相手との共通点を見つけ、トゲまると一緒に言葉のトゲを減らしましょう。",
+        "marketingUrl": "https://haruharuoharu.github.io/common-root/",
+        "supportUrl": "https://github.com/haruharuoharu/common-root/issues",
+        "privacyPolicyUrl": "https://haruharuoharu.github.io/common-root/privacy.html#ja"
+      },
+      "en-US": {
+        "title": "Common Root",
+        "subtitle": "Pause, find common ground",
+        "description": "Saw a post that made you angry? Before you reply, take a breath. Common Root helps you find the values you share with the other person, because deep down, we share the same root.\n\nCommon ground\n- Type the opinion that upset you, or pick one of the common examples\n- Picking an example pre-selects what the other person might care about\n- Choose from 12 value cards, such as Safety, Freedom, Fairness, Family and Kindness, for you and for them\n- A two-circle diagram shows what you both care about in the overlap\n\nSpike Check\n- Write the post you want to share and get a spikiness score from 0 to 100, based on a built-in list of harsh words\n- Harsh words are highlighted\n- Togemaru the cactus reacts, and a flower blooms when the spikes go down\n\nWords\n- Get four suggested messages that start from your common ground\n- Copy them with the Copy button or by long-pressing, or check their spikiness\n\nWorks in English and Japanese.\nFor anyone who wants to cool down before posting and talk with people who see things differently.",
+        "keywords": [
+          "post",
+          "calm",
+          "anger",
+          "rephrase",
+          "values",
+          "kindness",
+          "social media",
+          "empathy",
+          "tone check",
+          "cactus",
+          "civility"
+        ],
+        "promoText": "Angry at a post? Take a breath first. Find the values you share, then work with Togemaru the cactus to soften your words before you post.",
+        "marketingUrl": "https://haruharuoharu.github.io/common-root/",
+        "supportUrl": "https://github.com/haruharuoharu/common-root/issues",
+        "privacyPolicyUrl": "https://haruharuoharu.github.io/common-root/privacy.html#en"
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Common Root（コモンルート）"
+  },
+  "android": {
+    "app_name": "Common Root（コモンルート）"
+  }
+}

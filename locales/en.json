@@ -1,0 +1,8 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Common Root"
+  },
+  "android": {
+    "app_name": "Common Root"
+  }
+}
